@@ -1,4 +1,4 @@
-# Hi, I'm Yousef ELHAID 👋
+# Hi, I'm Yousef ELHAID
 
 **Full Stack Engineering Student** · GLSID @ ENSET Mohammedia · Morocco 🇲🇦
 
